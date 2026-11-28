@@ -1,4 +1,4 @@
-# Five-Stage 32-Bit MIPS-Like Processor in Verilog
+# Five-Stage Pipelined MIPS32 Processor in Verilog
 
 A simulation model of a 32-bit RISC processor with a five-stage pipeline and a custom MIPS-style instruction set. Three machine-code programs exercise register arithmetic, load/store operations, and a factorial loop. The factorial example shows the full datapath at work: it reads `7` from memory, repeatedly multiplies and branches, and stores `5040` at word address `198`.
 
